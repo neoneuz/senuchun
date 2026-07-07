@@ -1,0 +1,58 @@
+:root {
+  /* Palette — warm ink & rose, not the default pink/purple gradient */
+  --ink: #2b1620;          /* near-black aubergine, primary text */
+  --ink-soft: #5c3b45;     /* secondary text */
+  --paper: #fdf6f2;        /* warm paper background */
+  --blush: #f7e2dc;        /* soft secondary background */
+  --rose: #c85c73;         /* primary accent */
+  --rose-deep: #a8425a;    /* hover/active state of accent */
+  --wine: #7a2e3a;         /* deep accent for buttons, headings */
+  --gold: #c79a5b;         /* muted gold for rules & seals */
+  --paper-shadow: rgba(43, 22, 32, 0.12);
+
+  /* Type */
+  --font-display: 'Fraunces', 'Iowan Old Style', serif;
+  --font-body: 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: 'Parisienne', cursive;
+
+  /* Spacing scale */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.75rem;
+  --space-4: 2.75rem;
+  --space-5: 4.5rem;
+
+  --radius: 18px;
+  --transition: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--wine);
+  outline-offset: 3px;
+}

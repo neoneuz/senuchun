@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Senga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,500&family=Work+Sans:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/variables.css" />
+<link rel="stylesheet" href="/css/gate.css" />
+</head>
+<body class="gate-body">
+
+  <div class="hearts-field" id="heartsField" aria-hidden="true"></div>
+
+  <main class="gate-card">
+    <div class="wax-seal" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.1 2 4.5 5.4 4.1c2-.2 3.6.9 4.6 2.3 1-1.4 2.6-2.5 4.6-2.3C18 4.5 19.6 8.1 22 11.7 19.5 16.4 12 21 12 21z"/></svg>
+    </div>
+
+    <span class="gate-eyebrow">senga</span>
+    <h1>Hammasi boshlangan kunni eslaysanmi?</h1>
+    <p class="hint">Buni ochish uchun uchrashgan sanamizni kiriting.</p>
+
+    <hr class="gate-divider" />
+
+    <form class="gate-form" id="gateForm" autocomplete="off">
+      <input
+        type="text"
+        id="passwordInput"
+        class="date-input"
+        placeholder="masalan: 2020-05-14"
+        aria-label="Biz uchrashgan sana"
+        required
+      />
+      <button type="submit" class="gate-submit" id="gateSubmit">Ochish ✉️</button>
+      <p class="gate-error" id="gateError" role="alert"></p>
+    </form>
+  </main>
+
+  <script src="/js/hearts.js"></script>
+  <script src="/js/gate.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Senga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,500&family=Work+Sans:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/variables.css" />
+<link rel="stylesheet" href="/css/home.css" />
+</head>
+<body class="home-body">
+
+  <div class="hearts-field" id="heartsField" aria-hidden="true"></div>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <p class="hero-script">senga,</p>
+    <h1>Har bir yo'l baribir <em>senga qaytadi</em></h1>
+    <!-- ✏️ EDIT: write your own message here -->
+    <p class="hero-message" lang="ru">Если ты сейчас читаешь эти строки, значит, мне всё-таки хватило смелости сказать то, что давно было в моём сердце.</p>
+    <p class="hero-message" lang="ru">Я долго думал обо всём, что произошло между нами. Со временем я понял одну очень важную вещь: мы оба совершали ошибки.</p>
+    <p class="hero-message" lang="ru">Ты смогла признать свою ошибку и попросить прощения. А я... вместо того чтобы сохранить то, что было для меня таким дорогим, стал холодным, отдалился и начал игнорировать тебя. Тогда мне казалось, что так будет правильно. Но сегодня я понимаю, что это было моим самым неправильным решением.</p>
+    <p class="hero-message" lang="ru">Я не пишу это, чтобы вызвать жалость или заставить тебя вернуться. Я просто хочу быть честным перед тобой и перед самим собой.</p>
+    <p class="hero-message" lang="ru">Мне очень жаль, что я причинил тебе боль своим безразличием. Если бы можно было вернуть время назад, я бы многое сделал иначе.</p>
+    <p class="hero-message" lang="ru">Я не знаю, что ты сейчас чувствуешь ко мне. Возможно, уже ничего. И я приму любой твой ответ с уважением.</p>
+    <p class="hero-message" lang="ru">Но если где-то в глубине твоего сердца ещё осталось хоть немного тепла ко мне, я был бы бесконечно счастлив, если бы ты дала нам ещё один шанс.</p>
+    <p class="hero-message" lang="ru">На этот раз я хочу не просто любить тебя словами, а каждый день доказывать это своими поступками.</p>
+    <p class="hero-message" lang="ru">Спасибо, что дочитала до конца. ❤️</p>
+    <hr class="hero-divider" />
+    <a href="#gallery" class="scroll-cue">
+      Bizning hikoyamiz
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16m0 0l-6-6m6 6l6-6"/></svg>
+    </a>
+  </header>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="section" id="gallery">
+    <div class="section-head">
+      <span class="eyebrow">bir nechta kadr</span>
+      <h2>Bizning lahzalarimiz</h2>
+    </div>
+    <div class="gallery" id="galleryGrid"></div>
+  </section>
+
+  <!-- ================= QUESTION ================= -->
+  <section class="section letter-section">
+    <div class="letter-card">
+      <span class="eyebrow">yana bir narsa</span>
+      <h2>Bizga yana bir imkoniyat berasanmi?</h2>
+
+      <div class="answer-actions">
+        <button type="button" class="btn-yes" id="yesBtn">❤️ Ha, qaytadan birga bo'laylik</button>
+        <button type="button" class="btn-no" id="noBtn">💔 Yo'q</button>
+      </div>
+
+      <p class="response-note" id="responseNote" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    ♥ bilan yaratilgan — maxfiy va faqat sen uchun.
+  </footer>
+
+  <script src="/js/hearts.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
